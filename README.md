@@ -65,6 +65,6 @@ Inbound webhooks return empty TwiML immediately; replies go out through the queu
 
 ## Who built this
 
-Gagan Dasari. I run [GTMpro](https://gtmpro.com.au), an agentic GTM engineering practice in Melbourne. Relay is one of the systems in the [catalogue](https://gtmpro.com.au).
+Gagan Dasari. I'm building [Ricasso](https://ricasso.ai), the AI teamspace for sales.
 
-gagan@gtmpro.com.au · [LinkedIn](https://www.linkedin.com/in/gaganbuilds) · [GitHub](https://github.com/sanityvsvanity)
+gagan@ricasso.ai · [LinkedIn](https://www.linkedin.com/in/gaganbuilds) · [GitHub](https://github.com/sanityvsvanity)
